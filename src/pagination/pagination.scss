@@ -48,6 +48,27 @@
     border-color: transparent;
   }
 
+  // The default focus outline blends into the accent background, so add an inner ring
+  .current,
+  [aria-current]:not([aria-current='false']) {
+    // fallback :focus state
+    &:focus {
+      @include focusOutlineOnEmphasis;
+
+      // remove fallback :focus if :focus-visible is supported
+      // stylelint-disable-next-line selector-max-specificity
+      &:not(:focus-visible) {
+        outline: solid 1px transparent;
+        box-shadow: none;
+      }
+    }
+
+    // default focus state
+    &:focus-visible {
+      @include focusOutlineOnEmphasis;
+    }
+  }
+
   .gap,
   .disabled,
   [aria-disabled='true'],
