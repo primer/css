@@ -1,5 +1,11 @@
 # @primer/css
 
+## 22.3.4
+
+### Patch Changes
+
+- [#3237](https://github.com/primer/css/pull/3237) [`9b16625`](https://github.com/primer/css/commit/9b16625cfb23b527739dc315cde64a09a4cd8ecd) Thanks [@mattcosta7](https://github.com/mattcosta7)! - Count `.markdown-body` list nesting from the markdown root, so markdown rendered inside a list item keeps decimal and disc markers on its top-level lists. Nested `<ol type>` lists now keep the marker their `type` attribute sets instead of becoming lower-roman, and `<ul type>` markers are preserved.
+
 ## 22.3.3
 
 ### Patch Changes
