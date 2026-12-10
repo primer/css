@@ -43,7 +43,7 @@ jobs:
     secrets:
       gh_token: ${{ secrets.GITHUB_TOKEN }}
     with:
-      node_version: 20
+      node_version: 24
       install: npm i && cd docs && npm i && cd ..
       build: npm run build:docs
       output_dir: docs/public

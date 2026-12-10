@@ -1,5 +1,7 @@
 module.exports = {
   extends: ['@primer/stylelint-config'],
   ignoreFiles: ['**/*.js', '**/*.cjs'],
-  rules: {}
+  rules: {
+    'at-rule-prelude-no-invalid': [true, {ignoreAtRules: ['mixin']}]
+  }
 }
