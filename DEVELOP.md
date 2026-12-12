@@ -28,7 +28,7 @@ Here's what you need to know about how the files are structured in both git and 
 
 ## Install
 
-Run `npm install` to install the npm dependencies.
+Use Node.js 24, matching CI, and run `npm install` to install the npm dependencies.
 
 ### The docs directory
 

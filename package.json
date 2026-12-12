@@ -40,7 +40,7 @@
     "build:css": "script/build-css.js",
     "dist": "script/dist.js",
     "dist:watch": "chokidar \"src/**/*.scss\" -c \"script/dist.js\"",
-    "stylelint": "stylelint --quiet --rd 'src/**/*.scss'",
+    "stylelint": "stylelint --quiet --report-needless-disables 'src/**/*.scss'",
     "stylelint:fix": "npm run stylelint -- --fix",
     "stylelint:remove-disables": "script/stylelint-remove-disables.js 'src/**/*.scss'",
     "stylelint:add-disables": "script/stylelint-add-disables.js 'src/**/*.scss'",
@@ -53,12 +53,12 @@
     "build:storybook": "cd docs && npm i && npm run build:storybook"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.0",
+    "@changesets/changelog-github": "^2.0.0",
     "@changesets/cli": "^3.0.1",
     "@csstools/postcss-sass": "^5.1.1",
     "@github/prettier-config": "^0.0.6",
     "@primer/primitives": "^11.8.1",
-    "@primer/stylelint-config": "^13.2.3",
+    "@primer/stylelint-config": "13.6.0",
     "autoprefixer": "^10.4.18",
     "chokidar-cli": "^3.0.0",
     "cssstats": "^4.0.5",
