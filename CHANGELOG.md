@@ -1,5 +1,11 @@
 # @primer/css
 
+## 22.3.5
+
+### Patch Changes
+
+- [#3247](https://github.com/primer/css/pull/3247) [`8ff8a88`](https://github.com/primer/css/commit/8ff8a88305f784ecefb1e2763950f4c1d4aea29d) Thanks [@blkdm0n](https://github.com/blkdm0n)! - Add a visible focus ring to the current page in `.pagination`, so keyboard focus no longer blends into the accent background.
+
 ## 22.3.4
 
 ### Patch Changes
