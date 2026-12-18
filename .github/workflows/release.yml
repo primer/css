@@ -46,13 +46,12 @@ jobs:
 
       - name: Create release pull request or publish to npm
         id: changesets
-        uses: changesets/action@master
+        uses: changesets/action@v2.2.0
         with:
-          title: Release Tracking
+          pr-title: Release Tracking
           # This expects you to have a script called release which does a build for your packages and calls changeset publish
-          publish: npm run release
-        env:
-          GITHUB_TOKEN: ${{ steps.get-access-token.outputs.access-token }}
+          publish-script: npm run release
+          github-token: ${{ steps.get-access-token.outputs.access-token }}
 
   release-candidate:
     name: Candidate
